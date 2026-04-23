@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthLens - AI-Powered Fake News Detection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="shield-icon">⛔</span>
+                <span>TruthLens</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" class="nav-link" data-page="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="features">Features</a></li>
+                <li><a href="#" class="nav-link" data-page="analyze">Analyze</a></li>
+                <li><a href="#" class="nav-link" data-page="how-it-works">How It Works</a></li>
+                <li><a href="#" class="nav-link" data-page="pricing">Pricing</a></li>
+                <li><a href="#" class="nav-link" data-page="faq">FAQ</a></li>
+                <li><a href="#" class="nav-link" data-page="about">About</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">🌙</button>
+                <button class="btn-primary" id="startBtn">Start Analyzing</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="ai-badge">🚀 AI-Powered Analysis</span>
+                    <h1 class="hero-title">Detect Fake News <span class="highlight">Before It Spreads</span></h1>
+                    <p class="hero-description">Our advanced AI instantly analyzes news articles, verifies sources, and provides detailed credibility scores. Protect yourself from misinformation with cutting-edge technology.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary btn-lg" data-page="analyze">Start Analyzing Now</button>
+                        <button class="btn-secondary btn-lg" data-page="how-it-works">Learn How It Works</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50M+</span>
+                            <span class="stat-label">Articles Analyzed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">99.8%</span>
+                            <span class="stat-label">Accuracy Rate</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">Countries</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card">
+                        <div class="card-content">
+                            <div class="score-circle">85</div>
+                            <p>Credibility Score</p>
+                            <div class="mini-chart">
+                                <div class="chart-bar" style="height: 60%"></div>
+                                <div class="chart-bar" style="height: 80%"></div>
+                                <div class="chart-bar" style="height: 40%"></div>
+                                <div class="chart-bar" style="height: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Badge Section -->
+            <section class="trust-section">
+                <h2>Trusted By</h2>
+                <div class="trust-logos">
+                    <div class="trust-item">🏛️ Government Agencies</div>
+                    <div class="trust-item">📰 News Organizations</div>
+                    <div class="trust-item">🎓 Educational Institutions</div>
+                    <div class="trust-item">🤝 NGOs & Think Tanks</div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="stats-section">
+                <h2>Our Impact</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">📊</div>
+                        <h3>Real-time Detection</h3>
+                        <p>Analyze content within milliseconds using our advanced AI algorithms and machine learning models.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                        <span class="progress-text">Speed: 95%</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <h3>High Accuracy</h3>
+                        <p>Our AI achieves 99.8% accuracy in identifying misinformation and fake news content.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 99.8%"></div>
+                        </div>
+                        <span class="progress-text">Accuracy: 99.8%</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🌍</div>
+                        <h3>Global Coverage</h3>
+                        <p>Support for 50+ languages and content verification across 120+ countries worldwide.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 87%"></div>
+                        </div>
+                        <span class="progress-text">Coverage: 87%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Highlight Section -->
+            <section class="features-highlight">
+                <h2>Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card" data-feature="1">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Source Verification</h3>
+                        <p>Automatically verify the credibility and reputation of news sources using our comprehensive database.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                    <div class="feature-card" data-feature="2">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Instant Analysis</h3>
+                        <p>Get detailed results in seconds with our high-performance AI models optimized for speed and accuracy.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                    <div class="feature-card" data-feature="3">
+                        <div class="feature-icon">📊</div>
+                        <h3>Sentiment Analysis</h3>
+                        <p>Identify emotional manipulation and bias in articles to help you recognize propaganda techniques.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                    <div class="feature-card" data-feature="4">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Multi-Language Support</h3>
+                        <p>Analyze content in multiple languages with our advanced natural language processing capabilities.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                    <div class="feature-card" data-feature="5">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Fact Checking</h3>
+                        <p>Cross-reference claims with verified sources and fact-checking databases in real-time.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                    <div class="feature-card" data-feature="6">
+                        <div class="feature-icon">📱</div>
+                        <h3>API Integration</h3>
+                        <p>Easy integration with your existing platforms through our powerful REST API.</p>
+                        <a href="#" class="feature-link">Learn more →</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline Section -->
+            <section class="timeline-section">
+                <h2>Our Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3> AUG 2025</h3>
+                            <p>TruthLens founded with a mission to combat misinformation</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3> SEPTEMBER 2025</h3>
+                            <p>Launched AI-powered analysis engine with 85% accuracy</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3> OCTOBER 2025</h3>
+                            <p>Expanded to 50+ languages</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>2026</h3>
+                            <p>Achieved 99.8% accuracy and expanded to 120+ countries</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>2026</h3>
+                            <p>AI model upgraded with deep learning capabilities</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>2026</h3>
+                            <p>Launching advanced real-time monitoring and API services</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="testimonials-section">
+                <h2>What Users Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"TruthLens has transformed how we verify news in our newsroom. The accuracy is incredible!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">P</div>
+                            <div>
+                                <p class="author-name">priyanshu</p>
+                                <p class="author-role">ABESIT STUDENT</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Finally, a tool that helps me distinguish between real and fake information online. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">NP</div>
+                            <div>
+                                <p class="author-name">nikhil</p>
+                                <p class="author-role">ABESIT STUDENT</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"As an educator, this tool is invaluable for teaching media literacy to my students."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RC</div>
+                            <div>
+                                <p class="author-name">ROHIT</p>
+                                <p class="author-role">University Professor</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <h2>Ready to Verify Your News?</h2>
+                <p>Join thousands of users who trust TruthLens to keep them informed</p>
+                <button class="btn-primary btn-xl" data-page="analyze">Start Your Free Analysis</button>
+            </section>
+        </section>
+
+        <!-- Features Page -->
+        <section id="features" class="page">
+            <div class="page-header">
+                <h1>Advanced Features</h1>
+                <p>Explore the powerful tools that make TruthLens the leading fake news detection platform</p>
+            </div>
+
+            <div class="features-detailed">
+                <div class="feature-detail-item">
+                    <div class="feature-detail-content">
+                        <h2>Source Credibility Analysis</h2>
+                        <p>Our AI examines the publication history, domain reputation, and journalistic standards of news sources to establish credibility scores.</p>
+                        <ul class="feature-list">
+                            <li>✓ Real-time database of 10,000+ news sources</li>
+                            <li>✓ Historical accuracy tracking</li>
+                            <li>✓ Domain reputation analysis</li>
+                            <li>✓ Editorial standards verification</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-visual">
+                        <div class="feature-demo">📊</div>
+                    </div>
+                </div>
+
+                <div class="feature-detail-item reverse">
+                    <div class="feature-detail-content">
+                        <h2>Sentiment & Bias Detection</h2>
+                        <p>Advanced NLP algorithms detect emotional manipulation, bias, and propaganda techniques embedded in news content.</p>
+                        <ul class="feature-list">
+                            <li>✓ Emotional language detection</li>
+                            <li>✓ Political bias identification</li>
+                            <li>✓ Propaganda pattern recognition</li>
+                            <li>✓ Language manipulation alerts</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-visual">
+                        <div class="feature-demo">🧠</div>
+                    </div>
+                </div>
+
+                <div class="feature-detail-item">
+                    <div class="feature-detail-content">
+                        <h2>Claim Verification Engine</h2>
+                        <p>Automatically cross-references factual claims against verified sources and fact-checking databases worldwide.</p>
+                        <ul class="feature-list">
+                            <li>✓ Fact-checking database integration</li>
+                            <li>✓ Expert source verification</li>
+                            <li>✓ Citation validation</li>
+                            <li>✓ Data accuracy checking</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-visual">
+                        <div class="feature-demo">🔍</div>
+                    </div>
+                </div>
+
+                <div class="feature-detail-item reverse">
+                    <div class="feature-detail-content">
+                        <h2>Multilingual Processing</h2>
+                        <p>Support for 50+ languages with native language understanding and cultural context awareness.</p>
+                        <ul class="feature-list">
+                            <li>✓ 50+ language support</li>
+                            <li>✓ Cultural context analysis</li>
+                            <li>✓ Translation verification</li>
+                            <li>✓ Regional fact-checking</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-visual">
+                        <div class="feature-demo">🌍</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analyze Page -->
+        <section id="analyze" class="page">
+            <div class="analyze-container">
+                <div class="page-header">
+                    <h1>Analyze News Content</h1>
+                    <p>Paste a URL or article text to check its credibility</p>
+                </div>
+
+        
+                <div class="analyze-tabs">
+    <button class="tab-btn active" data-tab="text">Text Input</button>
+    <button class="tab-btn" data-tab="url">URL Input</button>
+    <button class="tab-btn" data-tab="media">Media Input</button>
+</div>
+
+<div class="analyze-form">
+    <!-- Text Input Tab -->
+    <div class="tab-content active" id="text-tab">
+        <label for="textInput">Paste Article Text</label>
+        <textarea id="textInput" placeholder="Paste article text here..." rows="8"></textarea>
+    </div>
+    <!-- URL Input Tab -->
+    <div class="tab-content" id="url-tab">
+        <label for="urlInput">Enter Article URL</label>
+        <input type="url" id="urlInput" placeholder="https://example.com/article">
+    </div>
+    <!-- Media Input Tab (NEW) -->
+    <div class="tab-content" id="media-tab">
+        <label for="mediaInput">Upload Image or Video</label>
+        <input type="file" id="mediaInput" accept="image/*,video/*">
+        <small>Supported: JPG, PNG, MP4, MOV. Max size: 20MB</small>
+        <div id="mediaPreview" style="margin-top:12px;"></div>
+    </div>
+   <button class="btn-primary btn-large" id="analyzeBtn">Analyze Content</button>
+</div>
+
+
+             <!--  <div class="analyze-form">
+                    <div class="tab-content active" id="text-tab">
+                        <label for="textInput">Paste Article Text</label>
+                        <textarea id="textInput" placeholder="Paste article text here..." rows="8"></textarea>
+                    </div>
+
+                    <div class="tab-content" id="url-tab">
+                        <label for="urlInput">Enter Article URL</label>
+                        <input type="url" id="urlInput" placeholder="https://example.com/article">
+                    </div>
+
+                    <button class="btn-primary btn-large" id="analyzeBtn">Analyze Content</button>
+                </div>-->
+
+                <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Analyzing content with AI...</p>
+                    <div class="loading-bar">
+                        <div class="loading-progress"></div>
+                    </div>
+                </div>
+
+                <div id="resultsSection" class="results-section" style="display: none;">
+                    <h2>Analysis Results</h2>
+                    
+                    <div class="results-overview">
+                        <div class="result-card main-score">
+                            <div class="circular-progress">
+                                <svg viewBox="0 0 120 120">
+                                    <circle cx="60" cy="60" r="54" class="progress-bg"></circle>
+                                    <circle cx="60" cy="60" r="54" class="progress-fill" id="progressCircle"></circle>
+                                </svg>
+                                <div class="score-text">
+                                    <span class="score-number" id="scoreNumber">0</span>
+                                    <span class="score-label">Credibility</span>
+                                </div>
+                            </div>
+                            <div class="score-interpretation">
+                                <p id="scoreInterpretation">Analyzing...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="results-grid">
+                        <div class="result-card">
+                            <h3>Source Rating</h3>
+                            <div class="rating" id="sourceRating">High</div>
+                            <p class="rating-detail" id="sourceDetail">Source is verified</p>
+                        </div>
+
+                        <div class="result-card">
+                            <h3>Sentiment Analysis</h3>
+                            <p id="sentimentResult">Professional - Neutral tone</p>
+                            <div class="sentiment-gauge">
+                                <div class="gauge-negative">Negative</div>
+                                <div class="gauge-neutral">Neutral</div>
+                                <div class="gauge-positive">Positive</div>
+                            </div>
+                        </div>
+
+                        <div class="result-card">
+                            <h3>Language Patterns</h3>
+                            <p id="languageResult">Professional writing detected</p>
+                            <div class="language-tags">
+                                <span class="tag">Formal</span>
+                                <span class="tag">Journalistic</span>
+                            </div>
+                        </div>
+
+                        <div class="result-card">
+                            <h3>Confidence Score</h3>
+                            <div class="confidence-display" id="confidenceDisplay">95%</div>
+                            <p class="confidence-text">High confidence in analysis</p>
+                        </div>
+                    </div>
+
+                    <div class="findings-section">
+                        <h3>Detailed Findings</h3>
+                        <div id="findingsList" class="findings-list"></div>
+                    </div>
+
+                    <div class="recommendations-section">
+                        <h3>Recommendations</h3>
+                        <div id="recommendationsList" class="recommendations-list"></div>
+                    </div>
+
+                    <button class="btn-secondary" id="resetBtn">Analyze Another Article</button>
+ 
+
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Page -->
+        <section id="how-it-works" class="page">
+            <div class="page-header">
+                <h1>How It Works</h1>
+                <p>Three simple steps to verify any news article</p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📄</div>
+                    <h3>Submit Content</h3>
+                    <p>Paste a URL or article text into our analysis tool. We accept news articles, social media posts, and blog content.</p>
+                    <div class="step-details">
+                        <p>• Supports URLs from any website</p>
+                        <p>• Direct text pasting available</p>
+                        <p>• Handles multiple formats</p>
+                    </div>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🧠</div>
+                    <h3>AI Analysis</h3>
+                    <p>Our advanced AI examines language patterns, cross-references facts, verifies sources, and detects emotional manipulation.</p>
+                    <div class="step-details">
+                        <p>• Real-time processing</p>
+                        <p>• Multi-factor analysis</p>
+                        <p>• Deep learning algorithms</p>
+                    </div>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">📊</div>
+                    <h3>Get Results</h3>
+                    <p>Receive a detailed credibility report with scores, source verification, and actionable insights within seconds.</p>
+                    <div class="step-details">
+                        <p>• Comprehensive report</p>
+                        <p>• Actionable insights</p>
+                        <p>• Downloadable results</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-explanation">
+                <h2>Detailed Process Flow</h2>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <span class="process-number">1</span>
+                        <h4>Content Extraction</h4>
+                        <p>Extract and parse article content from URL or text input</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-number">2</span>
+                        <h4>Language Analysis</h4>
+                        <p>Detect language, sentiment, and linguistic patterns</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-number">3</span>
+                        <h4>Source Verification</h4>
+                        <p>Cross-reference source credibility and history</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-number">4</span>
+                        <h4>Fact Checking</h4>
+                        <p>Verify claims against fact-checking databases</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-number">5</span>
+                        <h4>Bias Detection</h4>
+                        <p>Identify potential bias and propaganda</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="process-number">6</span>
+                        <h4>Score Calculation</h4>
+                        <p>Generate credibility score and report</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Page -->
+        <section id="pricing" class="page">
+            <div class="page-header">
+                <h1>Simple Pricing</h1>
+                <p>Choose the plan that fits your needs</p>
+            </div>
+
+            <div class="pricing-toggle">
+                <span class="toggle-label">Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="slider"></span>
+                </label>
+                <span class="toggle-label">Yearly (Save 20%)</span>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price">$0<span>/month</span></div>
+                    <p class="price-description">Perfect for trying out</p>
+                    <ul class="features-list">
+                        <li>✓ 5 analyses per month</li>
+                        <li>✓ Basic credibility score</li>
+                        <li>✓ Community support</li>
+                        <li>✗ Advanced features</li>
+                    </ul>
+                    <button class="btn-secondary">Get Started</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <span class="badge">Popular</span>
+                    <h3>Pro</h3>
+                    <div class="price">$9.99<span>/month</span></div>
+                    <p class="price-description">For professionals</p>
+                    <ul class="features-list">
+                        <li>✓ Unlimited analyses</li>
+                        <li>✓ Full credibility report</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ API access</li>
+                    </ul>
+                    <button class="btn-primary">Start Free Trial</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom</div>
+                    <p class="price-description">For large organizations</p>
+                    <ul class="features-list">
+                        <li>✓ Custom solutions</li>
+                        <li>✓ Dedicated support</li>
+                        <li>✓ Advanced API</li>
+                        <li>✓ White-label options</li>
+                    </ul>
+                    <button class="btn-secondary">Contact Sales</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Page -->
+        <section id="faq" class="page">
+            <div class="page-header">
+                <h1>Frequently Asked Questions</h1>
+                <p>Find answers to common questions about TruthLens</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How accurate is TruthLens?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>TruthLens achieves 99.8% accuracy in identifying misinformation. Our AI is trained on millions of verified articles and fact-checked sources, continuously updated to improve performance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What file formats do you support?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We support URLs from any website and direct text input. You can paste article text in any format, and we'll automatically extract and analyze the content.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is my data private and secure?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We use end-to-end encryption and never store your submitted content. Your data is processed securely and deleted after analysis. We comply with GDPR and privacy regulations.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I integrate TruthLens with my application?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer REST API and webhooks for easy integration. Pro and Enterprise plans include API access with comprehensive documentation and support.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you support multiple languages?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! We support 50+ languages with native language understanding. Our AI can analyze content in any language and provide credibility scores with cultural context awareness.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does analysis take?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Analysis typically takes 2-5 seconds depending on article length. Our optimized infrastructure ensures fast processing without compromising accuracy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="page-header">
+                <h1>About TruthLens</h1>
+                <p>Fighting misinformation with cutting-edge AI technology</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-section">
+                    <h2>Our Mission</h2>
+                    <p>TruthLens is dedicated to combating misinformation and fake news through cutting-edge artificial intelligence. We believe that access to accurate information is fundamental to a healthy society and informed decision-making.</p>
+                </div>
+
+                <div class="about-section">
+                    <h2>What We Do</h2>
+                    <p>Using advanced machine learning algorithms and natural language processing, TruthLens analyzes news articles, social media posts, and blog content to determine credibility and detect potential misinformation. Our AI examines multiple factors including source reputation, language patterns, sentiment, and factual consistency.</p>
+                </div>
+
+                <div class="about-section">
+                    <h2>Our Technology</h2>
+                    <p>Our platform utilizes state-of-the-art deep learning models trained on millions of news articles and fact-checked sources. We continuously update our database and algorithms to stay ahead of new misinformation tactics and emerging threats.</p>
+                </div>
+
+                <div class="team-section">
+                    <h2>Our Team</h2>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-avatar">👨‍💼</div>
+                            <h3>NIkhil kumar</h3>
+                            <p class="member-role">CEO & Founder</p>
+                            <p class="member-bio">STUDENT OF ABESIT</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👩‍💻</div>
+                            <h3>PRIYANSHU KUMAR</h3>
+                            <p class="member-role">CTO</p>
+                            <p class="member-bio">STUDENT OF ABESIT</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👨‍🔬</div>
+                            <h3>NARENDRA KUMAR</h3>
+                            <p class="member-role">Head of Research</p>
+                            <p class="member-bio">STUDENT OF ABESIT</p>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👩‍🎓</div>
+                            <h3>PARTH RAJWAR</h3>
+                            <p class="member-role">Head of Partnerships</p>
+                            <p class="member-bio">STUDENT OF ABESIT</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-section">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions or feedback? We'd love to hear from you!</p>
+                    <div class="contact-links">
+                        <a href="support@truthlens.com" class="contact-link">📧 support@truthlens.com</a>
+                        <a href="tel:+1234567890" class="contact-link">📞 +91(620107977)</a>
+                        <a href="#" class="contact-link">🏢 Visit our office</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>TruthLens</h4>
+                <p>AI-powered fake news detection to help you verify information and combat misinformation.</p>
+                <div class="social-links">
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="GitHub">🐙</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#" data-page="analyze">Analyze News</a></li>
+                    <li><a href="#" data-page="features">Features</a></li>
+                    <li><a href="#" data-page="how-it-works">How It Works</a></li>
+                    <li><a href="#" data-page="pricing">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">API Docs</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Case Studies</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Stay Updated</h4>
+                <div class="newsletter">
+                    <input type="email" id="newsletterEmail" placeholder="Your email">
+                    <button class="btn-primary" id="newsletterBtn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TruthLens. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
